@@ -18,5 +18,7 @@
     "knowledge"
   ],
   "privacyPolicyUrl": "https://getfaster.dev/privacy/",
-  "termsOfServiceUrl": "https://getfaster.dev/terms/"
+  "termsOfServiceUrl": "https://getfaster.dev/terms/",
+  "documentationUrl": "https://getfaster.dev/connect/",
+  "supportUrl": "https://getfaster.dev/connect/#stuck"
 }
