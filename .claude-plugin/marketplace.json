@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "getfaster",
-      "source": "./",
+      "source": "./plugin",
       "description": "One memory for your team's AI agents: read what the team knows, and save decisions, facts and fixes."
     }
   ]

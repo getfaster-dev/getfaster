@@ -29,4 +29,4 @@ Do not save passwords, keys or other secrets, or private things about people.
 
 ## Login
 
-The first call opens a login: in Claude Code, run `/mcp` and pick getfaster. Log in with Google and click Allow. A new account is free: 1,000 credits, no card.
+The first time, getfaster asks the user to log in. If a tool says that a login is needed, ask the user to log in to getfaster in the MCP settings of their agent app. They log in with Google and click Allow. A new account is free: 1,000 credits, no card.
