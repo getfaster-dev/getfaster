@@ -1,0 +1,9 @@
+{
+  "name": "getfaster",
+  "version": "1.0.0",
+  "description": "One memory for your team's AI agents: read what the team knows, and save decisions, facts and fixes.",
+  "mcpServers": {
+    "getfaster": { "httpUrl": "https://getfaster.dev/mcp?via=gemini-cli" }
+  },
+  "contextFileName": "GEMINI.md"
+}

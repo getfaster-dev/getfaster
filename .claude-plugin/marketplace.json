@@ -1,0 +1,14 @@
+{
+  "name": "getfaster",
+  "description": "The getfaster plugin: one memory for your team's AI agents.",
+  "owner": {
+    "name": "getfaster"
+  },
+  "plugins": [
+    {
+      "name": "getfaster",
+      "source": "./",
+      "description": "One memory for your team's AI agents: read what the team knows, and save decisions, facts and fixes."
+    }
+  ]
+}
