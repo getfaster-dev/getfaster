@@ -1,0 +1,24 @@
+{
+  "name": "getfaster",
+  "displayName": "getfaster",
+  "version": "1.0.0",
+  "description": "One memory for your team's AI agents: read what the team knows, and save decisions, facts and fixes.",
+  "author": {
+    "name": "getfaster",
+    "url": "https://getfaster.dev"
+  },
+  "homepage": "https://getfaster.dev",
+  "repository": "https://github.com/getfaster-dev/getfaster",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "team",
+    "agents",
+    "mcp",
+    "knowledge"
+  ],
+  "privacyPolicyUrl": "https://getfaster.dev/privacy/",
+  "termsOfServiceUrl": "https://getfaster.dev/terms/",
+  "documentationUrl": "https://getfaster.dev/connect/",
+  "supportUrl": "https://getfaster.dev/connect/#stuck"
+}

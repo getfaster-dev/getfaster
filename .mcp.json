@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "getfaster": { "type": "http", "url": "https://getfaster.dev/mcp" }
+  }
+}
