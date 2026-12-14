@@ -16,5 +16,7 @@
     "agents",
     "mcp",
     "knowledge"
-  ]
+  ],
+  "privacyPolicyUrl": "https://getfaster.dev/privacy/",
+  "termsOfServiceUrl": "https://getfaster.dev/terms/"
 }
